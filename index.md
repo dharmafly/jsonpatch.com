@@ -156,6 +156,7 @@ If we're missing a library please let us know (see below)!
 - [json-patch](https://github.com/fge/json-patch)
 - [bsonpatch](https://bsonpatch.github.io/bsonpatch) (port of [zjsonpatch](https://github.com/flipkart-incubator/zjsonpatch) that uses [BSON](https://en.wikipedia.org/wiki/BSON) as document model)
 - [bsonpatch](https://github.com/ebay/bsonpatch) (older, not current supported, version of [bsonpatch](https://bsonpatch.github.io/bsonpatch))
+- [SJF4J](https://github.com/sjf4j-projects/sjf4j)
 
 ## Kotlin
 
