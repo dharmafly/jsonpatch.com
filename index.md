@@ -236,6 +236,7 @@ A collection of conformance tests for JSON Patch are maintained on Github:
 - [ExtendsClass](https://extendsclass.com/json-patch.html)
 - [JSON Patch Online](https://www.jsonpatchonline.com/)
 - [JSONViewerTool JSON Patch Generator](https://jsonviewertool.com/json-patch)
+- [Kit JSON Patch array move preview](https://kit.chcbz.net/tools/json-patch-array-move-index-preview/#move-forward)
 
 # JSON Schema
 
